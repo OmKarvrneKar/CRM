@@ -1,0 +1,129 @@
+# ==============================================================================
+# CRM - Root .gitignore
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# Environment & Credential Files
+# ------------------------------------------------------------------------------
+.env
+.env.*
+*.env
+!.env.example
+!.env.template
+*credentials*
+*.pem
+*.key
+*.crt
+*.cer
+*.pfx
+*.p12
+*.jks
+secrets/
+.secrets/
+
+# ------------------------------------------------------------------------------
+# Python & Virtual Environments
+# ------------------------------------------------------------------------------
+venv/
+.venv/
+env/
+ENV/
+virtualenv/
+.Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pyre/
+.pytype/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+*.egg-info/
+.installed.cfg
+*.egg
+*.whl
+.eggs/
+.tox/
+.nox/
+pip-wheel-metadata/
+share/python-wheels/
+
+# ------------------------------------------------------------------------------
+# Node.js, Vite, React & TypeScript
+# ------------------------------------------------------------------------------
+node_modules/
+jspm_packages/
+.pnp
+.pnp.js
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnpm-store/
+.vite/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+dist/
+dist-ssr/
+build/
+out/
+coverage/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ------------------------------------------------------------------------------
+# Logs, Temp Files & Runtime Artifacts
+# ------------------------------------------------------------------------------
+logs/
+*.log
+*.pid
+*.seed
+*.pid.lock
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.dump
+*.sqlite
+*.db
+
+# ------------------------------------------------------------------------------
+# IDEs, Editors & OS Metadata
+# ------------------------------------------------------------------------------
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.iml
+*.ipr
+*.iws
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
